@@ -94,8 +94,7 @@ from sage.categories.morphism import SetMorphism
 from sage.misc.cachefunc import cached_method
 from sage.structure.parent import Parent
 from sage.structure.unique_representation import UniqueRepresentation
-
-from sage.all import var
+from sage.symbolic.ring import var
 
 from sage.rings.integer_ring import ZZ
 from sage.rings.rational_field import QQ

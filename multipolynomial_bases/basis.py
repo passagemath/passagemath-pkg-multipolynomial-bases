@@ -9,7 +9,6 @@ Upperclasses for basis of of the ``MultivariatePolynomialAlgebra`` and ``FiniteR
 #                  http://www.gnu.org/licenses/
 #*****************************************************************************
 
-from sage.all import var
 from sage.categories.all import GradedAlgebrasWithBasis, CommutativeAlgebras, GradedAlgebras
 from sage.categories.all import Realizations
 from sage.categories.realizations import Category_realization_of_parent
@@ -25,6 +24,7 @@ from sage.structure.element import Element
 from sage.structure.parent import Parent
 from sage.structure.richcmp import richcmp
 from sage.structure.unique_representation import UniqueRepresentation
+from sage.symbolic.ring import var
 
 from sage.rings.integer_ring import ZZ
 from sage.sets.non_negative_integers import NonNegativeIntegers
