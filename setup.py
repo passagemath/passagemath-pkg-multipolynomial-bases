@@ -40,5 +40,11 @@ setup(
     ], # classifiers list: https://pypi.python.org/pypi?%3Aaction=list_classifiers
     keywords = "SageMath Schubert Grothendieck polynomials",
     packages = ['multipolynomial_bases'],
+    extras_require = {
+        'passagemath': ['passagemath-combinat',
+                        'passagemath-groups',
+                        'passagemath-repl',
+                        'passagemath-symbolics'],
+    },
     cmdclass = {'test': SageTest} # adding a special setup command for tests
 )
